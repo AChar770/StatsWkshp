@@ -62,8 +62,20 @@ function getMax(numbers) {
  * @param {number[]} numbers an array of integers
  * @returns {number} the range of the numbers (max - min)
  */
+
 function getRange(numbers) {
-  // TODO
+  let min = numbers[0];
+  let max = numbers[0];
+
+  for (let i = 1; i < numbers.length; i++) {
+    if (numbers[i] < min) {
+      min = numbers[i];
+    }
+    if (numbers[i] > max) {
+      max = numbers[i];
+    }
+  }
+  return max-min;
 }
 
 /**
@@ -71,7 +83,13 @@ function getRange(numbers) {
  * @returns {number[]} the even numbers in the array
  */
 function getEvens(numbers) {
-  // TODO
+  const evens = [];
+  for (const n of numbers) {
+    if (n % 2 === 0) {
+      evens.push(n);
+    }
+  }
+  return evens
 }
 
 /**
@@ -79,7 +97,13 @@ function getEvens(numbers) {
  * @returns {number[]} the odd numbers in the array
  */
 function getOdds(numbers) {
-  // TODO
+   const odds = [];
+  for (const n of numbers) {
+    if (n % 2 !== 0) {
+      odds.push(n);
+    }
+  }
+  return odds
 }
 
 // === READ BUT DO NOT EDIT THE CODE BELOW ===
